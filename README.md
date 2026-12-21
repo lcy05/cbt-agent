@@ -1,6 +1,6 @@
 # cbt-agent
 
-[![CI](https://github.com/lcy05/cbt-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/lcy05/cbt-agent/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lcy05/cbt-agent)](https://github.com/lcy05/cbt-agent/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Java 17](https://img.shields.io/badge/Java-17-orange.svg)](https://openjdk.org/projects/jdk/17/)
+[![CI](https://github.com/lcy05/cbt-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/lcy05/cbt-agent/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/lcy05/cbt-agent)](https://github.com/lcy05/cbt-agent/releases) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE) [![Java 17](https://img.shields.io/badge/Java-17-orange.svg)](https://openjdk.org/projects/jdk/17/)
 
 一个基于 **Spring AI Alibaba Graph** 的「最小介入」认知行为自助练习闭环。后端用有向图驱动 10 个阶段，把所有模型输出约束在严格 JSON 与枚举白名单内；前端把走过的每一步画成可展开的思维链轨道。
 
@@ -135,7 +135,7 @@ build.cmd
 
 ## 许可
 
-[MIT](LICENSE) © 2026 luoch
+[MITNC-1.0](LICENSE) © 2026 luoch
 
 ## 免责声明
 
