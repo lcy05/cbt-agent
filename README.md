@@ -135,7 +135,7 @@ build.cmd
 
 ## 许可
 
-[MITNC-1.0](LICENSE) © 2026 luoch
+[MITNC-1.0](LICENSE) © 2026 lcy05
 
 ## 免责声明
 
